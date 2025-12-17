@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Management System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <div id="tit">📋 Task Management System</div>
+
+  <!-- Task Form -->
+  <form id="taskForm">
+    <input type="text" id="title" placeholder="Enter task title">
+    <input type="date" id="deadline">
+
+    <select id="status">
+      <option value="">Select Status</option>
+      <option value="pending">Pending</option>
+      <option value="processing">Processing</option>
+      <option value="completed">Completed</option>
+    </select>
+
+    <button type="submit">Add Task</button>
+    <input type="hidden" id="editId">
+  </form>
+
+  <!-- Error -->
+  <p id="error"></p>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="search" id="searchTask" placeholder="🔍 Search task...">
+  </div>
+
+  <!-- Filter -->
+  <div class="filters">
+    <select id="filterStatus">
+      <option value="all">All Tasks</option>
+      <option value="pending">Pending</option>
+      <option value="processing">Processing</option>
+      <option value="completed">Completed</option>
+      <option value="overdue">Overdue</option>
+    </select>
+  </div>
+
+  <!-- Task List -->
+  <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

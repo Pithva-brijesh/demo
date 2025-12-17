@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* Header */
+#tit {
+  background: linear-gradient(135deg, #0000ff, #0000ff);
+  color: white;
+  text-align: center;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* App */
+.app {
+  background: white;
+  width: 100%;
+  max-width: 720px;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+/* Form */
+form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+form input, form select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  flex: 1;
+}
+
+form button {
+  background: #0000ff;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #1e40af;
+}
+
+/* Error */
+#error {
+  color: #dc2626;
+  margin-top: 8px;
+}
+
+/* Search */
+.search-box {
+  margin: 15px 0;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+}
+
+/* Filter */
+.filters {
+  margin-bottom: 15px;
+}
+
+.filters select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Task List */
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+
+.task {
+  background: #f9fafb;
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 6px solid #94a3b8;
+  transition: transform 0.2s;
+}
+
+.task:hover {
+  transform: translateY(-2px);
+}
+
+/* Status Colors */
+.pending {
+  border-left-color: #f59e0b;
+  background: #fffbeb;
+}
+
+.processing {
+  border-left-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.completed {
+  border-left-color: #16a34a;
+  background: #ecfdf5;
+  opacity: 0.7;
+  text-decoration: line-through;
+}
+
+.overdue {
+  border-left-color: #dc2626;
+  background: #fff1f2;
+}
+
+/* Buttons */
+.actions button {
+  margin-left: 6px;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+}
+
+.edit { background: #000000; }
+.delete { background: #dc2626; }
+
+/* Responsive */
+@media (max-width: 600px) {
+  form {
+    flex-direction: column;
+  }
+
+  .task {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
